@@ -8,7 +8,8 @@ int main() {
 	printf("Введіть a і b: ");
 	scanf("%lf %lf", &a, &b);
 	
-	printf("Результат max(%f, 2*%f) + max(2*%f-%f, %f) = %f", a, b, a, b, b, max(a, 2*b) + max(2*a - b, b));
+	double result = max(a, 2*b) + max(2*a - b, b);
+	printf("Результат max(%f, 2*%f) + max(2*%f-%f, %f) = %f", a, b, a, b, b, result);
 }
 
 double max(double x, double y) {
